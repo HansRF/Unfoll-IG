@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cek Follower Instagram</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🔍 Cek Follower Instagram</h1>
+    <p>Pilih file dari ekspor informasi Instagram kamu. Jika daftar follower terpecah menjadi beberapa file (contoh: <code>followers_1.json</code>, <code>followers_2.json</code>), pilih semuanya.</p>
+
+    <div class="upload-box">
+      <label for="followersFile">📥 Follower saat ini:</label>
+      <input type="file" id="followersFile" accept=".json,application/json" multiple>
+
+      <label for="followingFile">📥 Akun yang kamu follow:</label>
+      <input type="file" id="followingFile" accept=".json,application/json" multiple>
+
+      <label for="previousFollowersFile">🕘 Follower dari ekspor lama (opsional, untuk cek unfollow):</label>
+      <input type="file" id="previousFollowersFile" accept=".json,application/json" multiple>
+      <p class="help-text">Bandingkan file follower lama dengan file follower saat ini. Satu ekspor terbaru tidak bisa menunjukkan riwayat unfollow.</p>
+
+      <button onclick="cekNonFollback()">🚀 Cek Sekarang</button>
+    </div>
+
+    <div id="hasil" class="result-box"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
