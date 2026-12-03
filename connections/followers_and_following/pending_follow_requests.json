@@ -1,43 +1,20 @@
 {
-  "relationships_follow_requests_sent": [
+  "timestamp": 1778623238,
+  "media": [
+    
+  ],
+  "label_values": [
     {
-      "title": "",
-      "media_list_data": [
-        
-      ],
-      "string_list_data": [
-        {
-          "href": "https://www.instagram.com/dheput_k",
-          "value": "dheput_k",
-          "timestamp": 1769076066
-        }
-      ]
+      "label": "URL",
+      "value": ""
     },
     {
-      "title": "",
-      "media_list_data": [
-        
-      ],
-      "string_list_data": [
-        {
-          "href": "https://www.instagram.com/fionnaath",
-          "value": "fionnaath",
-          "timestamp": 1769068753
-        }
-      ]
+      "label": "Name",
+      "value": "farhan"
     },
     {
-      "title": "",
-      "media_list_data": [
-        
-      ],
-      "string_list_data": [
-        {
-          "href": "https://www.instagram.com/kniaamnda1",
-          "value": "kniaamnda1",
-          "timestamp": 1751312900
-        }
-      ]
+      "label": "Username",
+      "value": "farhan._yl"
     }
   ]
 }

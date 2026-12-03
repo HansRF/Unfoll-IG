@@ -1,43 +1,82 @@
-{
-  "relationships_hide_stories_from": [
-    {
-      "title": "",
-      "media_list_data": [
-        
-      ],
-      "string_list_data": [
-        {
-          "href": "https://www.instagram.com/mashudah392",
-          "value": "mashudah392",
-          "timestamp": 1759764348
-        }
-      ]
-    },
-    {
-      "title": "",
-      "media_list_data": [
-        
-      ],
-      "string_list_data": [
-        {
-          "href": "https://www.instagram.com/dinnrraa_",
-          "value": "dinnrraa_",
-          "timestamp": 1699961320
-        }
-      ]
-    },
-    {
-      "title": "",
-      "media_list_data": [
-        
-      ],
-      "string_list_data": [
-        {
-          "href": "https://www.instagram.com/putrimey85",
-          "value": "putrimey85",
-          "timestamp": 1699961320
-        }
-      ]
-    }
-  ]
-}
+[
+  {
+    "timestamp": 1795964003,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "URL",
+        "value": ""
+      },
+      {
+        "label": "Name",
+        "value": "ni nengah"
+      },
+      {
+        "label": "Username",
+        "value": "ni_nengah_k"
+      }
+    ]
+  },
+  {
+    "timestamp": 1793446551,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "URL",
+        "value": ""
+      },
+      {
+        "label": "Name",
+        "value": "Mah'hudah"
+      },
+      {
+        "label": "Username",
+        "value": "mashudah392"
+      }
+    ]
+  },
+  {
+    "timestamp": 1793446551,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "URL",
+        "value": ""
+      },
+      {
+        "label": "Name",
+        "value": "\u00f0\u009d\u0094\u0087\u00f0\u009d\u0094\u00a6\u00f0\u009d\u0094\u00ab\u00f0\u009d\u0094\u00a6 \u00e2\u0084\u009c\u00f0\u009d\u0094\u00a6\u00f0\u009d\u0094\u00a3\u00f0\u009d\u0094\u009e \u00f0\u009d\u0094\u0084\u00f0\u009d\u0094\u00a6\u00f0\u009d\u0094\u00ab\u00f0\u009d\u0094\u00a6 \u00f0\u009d\u0094\u0093\u00f0\u009d\u0094\u00b2\u00f0\u009d\u0094\u00b1\u00f0\u009d\u0094\u00af\u00f0\u009d\u0094\u00a6"
+      },
+      {
+        "label": "Username",
+        "value": "dinnrraa_"
+      }
+    ]
+  },
+  {
+    "timestamp": 1793446551,
+    "media": [
+      
+    ],
+    "label_values": [
+      {
+        "label": "URL",
+        "value": ""
+      },
+      {
+        "label": "Name",
+        "value": "Putri Meyra Rahma"
+      },
+      {
+        "label": "Username",
+        "value": "putrimey85"
+      }
+    ]
+  }
+]
