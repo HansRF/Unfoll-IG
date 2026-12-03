@@ -3,30 +3,83 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cek Follower Instagram</title>
+  <meta name="theme-color" content="#6c5ce7">
+  <title>InstaCheck - Cek Follower</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="container">
-    <h1>🔍 Cek Follower Instagram</h1>
-    <p>Pilih file dari ekspor informasi Instagram kamu. Jika daftar follower terpecah menjadi beberapa file (contoh: <code>followers_1.json</code>, <code>followers_2.json</code>), pilih semuanya.</p>
+  <main class="app-shell">
+    <header class="hero">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 1 0 8.5 8.5A8.51 8.51 0 0 0 12 3.5Zm0 15a6.5 6.5 0 1 1 6.5-6.5A6.51 6.51 0 0 1 12 18.5Zm4.3-11.1a1.2 1.2 0 1 1-1.2-1.2 1.2 1.2 0 0 1 1.2 1.2ZM12 7.8a4.2 4.2 0 1 0 4.2 4.2A4.2 4.2 0 0 0 12 7.8Zm0 6.4A2.2 2.2 0 1 1 14.2 12 2.2 2.2 0 0 1 12 14.2Z"/></svg>
+      </div>
+      <div>
+        <p class="eyebrow">Instagram insight tool</p>
+        <h1>InstaCheck</h1>
+      </div>
+    </header>
 
-    <div class="upload-box">
-      <label for="followersFile">📥 Follower saat ini:</label>
-      <input type="file" id="followersFile" accept=".json,application/json" multiple>
+    <section class="intro">
+      <h2>Kenali siapa yang belum follow balik</h2>
+      <p>Unggah file JSON hasil ekspor Instagram. Semua proses dilakukan langsung di browser, aman dan privat.</p>
+    </section>
 
-      <label for="followingFile">📥 Akun yang kamu follow:</label>
-      <input type="file" id="followingFile" accept=".json,application/json" multiple>
+    <section class="upload-card" aria-label="Unggah file Instagram">
+      <div class="upload-grid">
+        <div class="file-field">
+          <input type="file" id="followersFile" accept=".json,application/json" multiple>
+          <label for="followersFile">
+            <span class="file-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4Zm-7 7a7 7 0 0 1 14 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </span>
+            <span class="file-copy">
+              <strong>Follower saat ini</strong>
+              <small>Pilih satu atau beberapa file JSON</small>
+              <span class="file-status" data-status-for="followersFile">Belum dipilih</span>
+            </span>
+            <span class="choose-btn">Pilih</span>
+          </label>
+        </div>
 
-      <label for="previousFollowersFile">🕘 Follower dari ekspor lama (opsional, untuk cek unfollow):</label>
-      <input type="file" id="previousFollowersFile" accept=".json,application/json" multiple>
-      <p class="help-text">Bandingkan file follower lama dengan file follower saat ini. Satu ekspor terbaru tidak bisa menunjukkan riwayat unfollow.</p>
+        <div class="file-field">
+          <input type="file" id="followingFile" accept=".json,application/json" multiple>
+          <label for="followingFile">
+            <span class="file-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm10-3v6m3-3h-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </span>
+            <span class="file-copy">
+              <strong>Akun yang kamu follow</strong>
+              <small>Pilih satu atau beberapa file JSON</small>
+              <span class="file-status" data-status-for="followingFile">Belum dipilih</span>
+            </span>
+            <span class="choose-btn">Pilih</span>
+          </label>
+        </div>
 
-      <button onclick="cekNonFollback()">🚀 Cek Sekarang</button>
-    </div>
+        <div class="file-field optional">
+          <input type="file" id="previousFollowersFile" accept=".json,application/json" multiple>
+          <label for="previousFollowersFile">
+            <span class="file-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8m0-5v5h5M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="file-copy">
+              <strong>Snapshot lama <em>Opsional</em></strong>
+              <small>Untuk membandingkan riwayat unfollow</small>
+              <span class="file-status" data-status-for="previousFollowersFile">Belum dipilih</span>
+            </span>
+            <span class="choose-btn">Pilih</span>
+          </label>
+        </div>
+      </div>
 
-    <div id="hasil" class="result-box"></div>
-  </div>
+      <button id="checkButton" class="primary-button" type="button" onclick="cekNonFollback()">
+        <span>Cek Sekarang</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </section>
+
+    <section id="hasil" class="result-box" aria-live="polite"></section>
+  </main>
 
   <script src="script.js"></script>
 </body>

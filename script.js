@@ -78,12 +78,28 @@ function appendAccountList(container, title, usernames) {
   container.appendChild(section);
 }
 
+document.querySelectorAll('.file-field input[type="file"]').forEach(input => {
+  input.addEventListener("change", () => {
+    const field = input.closest(".file-field");
+    const status = document.querySelector(`[data-status-for="${input.id}"]`);
+    const fileCount = input.files.length;
+
+    field.classList.toggle("has-files", fileCount > 0);
+    status.textContent = fileCount === 0
+      ? "Belum dipilih"
+      : `${fileCount} file dipilih`;
+  });
+});
+
 async function cekNonFollback() {
   const followersInput = document.getElementById("followersFile");
   const followingInput = document.getElementById("followingFile");
   const previousFollowersInput = document.getElementById("previousFollowersFile");
   const hasil = document.getElementById("hasil");
+  const button = document.getElementById("checkButton");
   hasil.replaceChildren();
+  button.disabled = true;
+  button.querySelector("span").textContent = "Memproses...";
 
   try {
     if (followersInput.files.length === 0 || followingInput.files.length === 0) {
@@ -122,5 +138,8 @@ async function cekNonFollback() {
     message.className = "error";
     message.textContent = error.message;
     hasil.appendChild(message);
+  } finally {
+    button.disabled = false;
+    button.querySelector("span").textContent = "Cek Sekarang";
   }
 }
